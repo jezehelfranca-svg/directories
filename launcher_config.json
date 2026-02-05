@@ -1,0 +1,42 @@
+{
+  "directories": {
+    "Power Layout": "C:\\Users\\HEC\\OneDrive - 현대엔지니어링(주)\\Desktop\\Project\\FOR CHECKING\\Power Layout",
+    "Cable Routing": "C:\\Users\\HEC\\OneDrive - 현대엔지니어링(주)\\Desktop\\Project\\FOR CHECKING\\Cable Routing",
+    "Cable Schedule": "C:\\Users\\HEC\\OneDrive - 현대엔지니어링(주)\\Desktop\\Project\\0003 Cable Sizing\\Cable Schedule from HTEC",
+    "Mechanical Items": "C:\\Users\\HEC\\OneDrive - 현대엔지니어링(주)\\Desktop\\Project\\FOR CHECKING\\MECHANICAL PKG",
+    "Lighting System": "C:\\Users\\HEC\\OneDrive - 현대엔지니어링(주)\\Desktop\\Project\\FOR CHECKING\\Lighting Drawings",
+    "Downloads": "C:\\Users\\HEC\\Downloads",
+    "Received Files": "C:\\Users\\HEC\\OneDrive - 현대엔지니어링(주)\\Documents\\Hi-TALK Received",
+    "TEMP FILES": "D:\\TEMP",
+    "Cable Gland Design": "C:\\Users\\HEC\\OneDrive - 현대엔지니어링(주)\\Desktop\\Project\\0002 MR\\Cable Gland\\After KOM\\Cable Gland Design",
+    "Cable Sizing": "C:\\Users\\HEC\\OneDrive - 현대엔지니어링(주)\\Desktop\\Project\\0003 Cable Sizing\\000 STA1 Project",
+    "Cable Gland Deliverable": "C:\\Users\\HEC\\OneDrive - 현대엔지니어링(주)\\Desktop\\Project\\0002 MR\\Cable Gland\\After KOM\\Deliverables",
+    "Cable Data": "C:\\Users\\HEC\\OneDrive - 현대엔지니어링(주)\\Desktop\\Project\\0003 Cable Sizing\\Vendor Data",
+    "Instrument PKG": "C:\\Users\\HEC\\OneDrive - 현대엔지니어링(주)\\Desktop\\Project\\FOR CHECKING\\Instrumentation PkGS",
+    "TID Power": "C:\\Users\\HEC\\OneDrive - 현대엔지니어링(주)\\Desktop\\Project\\FOR CHECKING\\TID POWER"
+  },
+  "bats": {
+    "HTML to MD v4": "D:\\Batch files\\HTML to MD v4.bat",
+    "HTML to MD v5": "D:\\Batch files\\HTML to MD v5.bat",
+    "recent_files": "D:\\Batch files\\recent_files.bat",
+    "EML_2_MD": "D:\\Batch files\\EML_2_MD.bat",
+    "email_organizer": "D:\\Batch files\\email_organizer.bat",
+    "cableschedMDbyArea": "D:\\Batch files\\cableschedMDbyArea.bat",
+    "Excel_file_merger2": "D:\\Batch files\\Excel_file_merger2.bat"
+  },
+  "apps": {
+    "Excel": "C:\\Program Files\\Microsoft Office\\root\\Office16\\EXCEL.EXE",
+    "OneNote": "C:\\Program Files\\Microsoft Office\\root\\Office16\\ONENOTE.EXE",
+    "MARKUPTOOL": "D:\\000_MINI_APPS\\UTILITIES\\markup_tool_2.exe",
+    "EXCELMERGE": "D:\\000_MINI_APPS\\UTILITIES\\excel_csv_merger_1.exe",
+    "MINICALC": "D:\\000_MINI_APPS\\UTILITIES\\minicalculator.exe",
+    "MOTOR_STATUS": "D:\\000_MINI_APPS\\motor_status_rev5.exe",
+    "GAD_RVW_CHECKLIST": "D:\\000_MINI_APPS\\motor_checklist_app_v4.exe",
+    "CABLE_DATA_VWR": "D:\\000_MINI_APPS\\cable_viewer5.exe"
+  },
+  "webapps": {
+    "Bard": "https://bard.google.com/chat",
+    "Gemini": "https://gemini.google.com/u/2/app",
+    "OpenAI": "https://chat.openai.com/"
+  }
+}
